@@ -1,0 +1,115 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: black; 
+}
+
+.top-banner {
+    background-color: #F5F5DC;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    border-bottom: 1px solid #ddd; 
+}
+
+.top-banner p {
+    margin: 0; 
+    color: #2c3e50;
+    font-size: 28px;
+    letter-spacing: 2px;
+}
+
+.men {
+    position: absolute;
+    left: 30px;
+    font-size: 16px;
+    text-decoration: none;
+    color: #333;
+    padding: 6px 12px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.men:hover {
+    background: #333;
+    color: white;
+}
+
+.brand-section {
+    margin-top: 100px;
+    padding: 20px;
+}
+
+.brand-section h2 {
+    margin-bottom: 15px;
+    font-size: 22px;
+    color: white;
+}
+
+.perfume-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.item {
+    width: 20%;
+    background: white;
+    padding: 12px;
+    border-radius: 12px;
+    text-align: center;
+    transition: 0.3s;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.item:hover {
+    transform: translateY(-5px);
+}
+
+.item img {
+    width: 100%;
+    height: 140px;
+    border-radius: 10px;
+}
+
+.item p {
+    margin-top: 10px;
+    font-size: 13px;
+    color: #333;
+}
+
+.perfumee {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.items {
+    width: 20%;
+    background: white;
+    padding: 12px;
+    border-radius: 12px;
+    text-align: center;
+    transition: 0.3s;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.items:hover {
+    transform: translateY(-5px);
+}
+
+.items img {
+    width: 50%;
+    height: 140px;
+    border-radius: 10px;
+}
+
+.items p {
+    margin-top: 10px;
+    font-size: 13px;
+    color: #333;
+}
